@@ -72,8 +72,6 @@ The project compares the following regression approaches:
 
 | Model | Purpose |
 
-|---|---|
-
 | Linear Regression | Baseline regression model |
 
 | Decision Tree Regressor | Non-linear tree-based model |
@@ -97,8 +95,6 @@ After hyperparameter tuning using `GridSearchCV`, the tuned Random Forest achiev
 
 
 | Metric | Score |
-
-|---|---:|
 
 | \*\*MAE\*\* | \*\*2.076\*\* |
 
